@@ -25,6 +25,10 @@ this repo only hosts the metadata and signatures needed to bootstrap `ezt`.
 
 ## Installation
 
+macOS is supported on Apple Silicon (M-series, arm64) only. Intel (x86-64)
+Macs are not supported. Linux and Windows retain amd64 and arm64 packages.
+On Apple Silicon, run the installer in a native arm64 shell.
+
 First, add the following to your shell profile (`~/.bashrc`, `~/.zshrc`,
 etc.):
 

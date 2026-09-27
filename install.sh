@@ -19,6 +19,18 @@
 #   - `command -v` not `which`
 set -e
 
+# Reject unsupported macOS targets before creating files or downloading data.
+OS=$(uname -s | tr '[:upper:]' '[:lower:]')
+case "$(uname -m)" in
+    x86_64|amd64) ARCH=amd64 ;;
+    aarch64|arm64) ARCH=arm64 ;;
+    *) printf 'Unsupported architecture: %s\n' "$(uname -m)" >&2; exit 1 ;;
+esac
+if [ "$OS/$ARCH" = darwin/amd64 ]; then
+    printf 'Unsupported platform: darwin/amd64. macOS requires Apple Silicon (arm64).\n' >&2
+    exit 1
+fi
+
 # -----------------------------------------------------------------------------
 # Phase 0: dependency preflight
 # -----------------------------------------------------------------------------
@@ -139,13 +151,7 @@ VERIFY_LOG=$(mktemp -t ez-toolkit-verify.XXXXXXXXXX) || {
 # Phase 1: HTTPS + SHA256
 # -----------------------------------------------------------------------------
 
-# 1. Detect platform.
-OS=$(uname -s | tr '[:upper:]' '[:lower:]')
-case "$(uname -m)" in
-    x86_64|amd64) ARCH=amd64 ;;
-    aarch64|arm64) ARCH=arm64 ;;
-    *) printf 'Unsupported architecture: %s\n' "$(uname -m)" >&2; exit 1 ;;
-esac
+# 1. Platform was detected before dependency preflight.
 
 # 2. Download bootstrap-index.conf (HTTPS trust) and extract data from it.
 #
@@ -191,10 +197,6 @@ case "$OS/$ARCH" in
     linux/arm64)
         PKG_NAME=$(extract_var PKG_linux_arm64)
         PKG_SHA=$(extract_var SHA_linux_arm64)
-        ;;
-    darwin/amd64)
-        PKG_NAME=$(extract_var PKG_darwin_amd64)
-        PKG_SHA=$(extract_var SHA_darwin_amd64)
         ;;
     darwin/arm64)
         PKG_NAME=$(extract_var PKG_darwin_arm64)
