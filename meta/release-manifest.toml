@@ -1,307 +1,270 @@
 schema_version = 1
-release_tag = 'V202609160845'
-release_time = '2026-09-16T08:46:40Z'
+release_tag = 'V202610211611'
+release_time = '2026-10-21T16:14:31Z'
 signing_algo = 'ECC P-521 + ML-KEM-1024 + ML-DSA-87'
-signing_key_fingerprint = 'ezpubkey-sha256:65ec20fc7d17ce2c090e78d402dd246ad090644edc49ecfdddaff92b52c8b855'
+signing_key_fingerprint = 'ezpubkey-sha256:00b515ccc7f0e6a874da2622eefa8725f2af61660f464b0296d20a42431d55b9'
 
 [commands]
 [commands.ezcrypt]
-version = '0.12.1'
+version = '1.0.0'
 description = "ezcrypt provides symmetric (AES-256-GCM + Argon2id) and asymmetric\n(PQ hybrid: ML-KEM + ML-DSA + ECC, or traditional ECC/ECIES/ECDSA)\ncryptographic operations including encryption, signing, key generation,\nand encrypted data inspection."
-platforms = ['darwin/amd64', 'darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
+platforms = ['darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
 
 [commands.ezcrypt.binaries]
-[commands.ezcrypt.binaries.'darwin/amd64']
-filename = 'ezcrypt_darwin_amd64'
-sha256 = '6c79f0c4f859380bf375c36a3a2ed299429a977a0a4c3f2184ca2fa64341446f'
-size_bytes = 12389728
-build_time = '2026-09-16T08:46:04Z'
-
 [commands.ezcrypt.binaries.'darwin/arm64']
 filename = 'ezcrypt_darwin_arm64'
-sha256 = '188166fc92c641f746f287ebd9e10f0fe97278a713a19e5886828f04d0c910c8'
-size_bytes = 11371714
-build_time = '2026-09-16T08:46:06Z'
+sha256 = 'd1d0c1870c28c611fc194f667337969a5e3b5d9823f3a47982480d418b13b3ee'
+size_bytes = 11837234
+build_time = '2026-10-21T16:13:15Z'
 
 [commands.ezcrypt.binaries.'linux/amd64']
 filename = 'ezcrypt_linux_amd64'
-sha256 = 'a7a6f979fd4c229038e53f5ecbfe83d4b95e1c6ec44f2136203d6db05c001f24'
-size_bytes = 12107938
-build_time = '2026-09-16T08:46:08Z'
+sha256 = '2ff79b0f309b3cb8dab4c73e63eb1a8eba6192eb37a086cd8e897315d0940829'
+size_bytes = 12562592
+build_time = '2026-10-21T16:13:18Z'
 
 [commands.ezcrypt.binaries.'linux/arm64']
 filename = 'ezcrypt_linux_arm64'
-sha256 = 'd53d7ef631141d1eeebfe4e0ac5d7cfeb6d746adc19cf491198ab2d02de326f9'
-size_bytes = 11075746
-build_time = '2026-09-16T08:46:10Z'
+sha256 = 'd1d548802ff0dcf89314f0984534d02df75d41287a30e955f0ff355e93c0a794'
+size_bytes = 11534496
+build_time = '2026-10-21T16:13:21Z'
 
 [commands.ezcrypt.binaries.'windows/amd64']
 filename = 'ezcrypt_windows_amd64.exe'
-sha256 = 'fbdd9834adf22d0b7398d46f1c7ab8a62f490f1fbfc19a04204c151a8c83ee5b'
-size_bytes = 12538368
-build_time = '2026-09-16T08:46:11Z'
+sha256 = 'badb423616e555075f64afb6916beb6151fc79070d5f7d3c3a8e04fe8f919189'
+size_bytes = 12975616
+build_time = '2026-10-21T16:13:26Z'
 
 [commands.ezcrypt.binaries.'windows/arm64']
 filename = 'ezcrypt_windows_arm64.exe'
-sha256 = 'de94e10b042ccda64d3d76a1c42e20692405a14cc878102db60383842f6ec3d9'
-size_bytes = 11280384
-build_time = '2026-09-16T08:46:13Z'
+sha256 = '10b4cd4cbd04c2bf9c0c16704ba4af51c2fe86734e8cd2ee5cee1b68fbddd6a4'
+size_bytes = 11724800
+build_time = '2026-10-21T16:13:32Z'
 
 [commands.ezgate]
-version = '0.1.4'
+version = '1.0.0'
 description = "ezgate verifies signed authorization bundles, enforces the target policy\nand verb schema, accounts for every use, and invokes only declared executables."
-platforms = ['darwin/amd64', 'darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
+platforms = ['darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
 
 [commands.ezgate.binaries]
-[commands.ezgate.binaries.'darwin/amd64']
-filename = 'ezgate_darwin_amd64'
-sha256 = '4d53be2c1220d8eec35a075bd235aad0bfc5cfd7924c44f4f54a596d117aecc7'
-size_bytes = 14594336
-build_time = '2026-09-16T08:46:14Z'
-
 [commands.ezgate.binaries.'darwin/arm64']
 filename = 'ezgate_darwin_arm64'
-sha256 = '6de14921076a96bdd09c838b02478409acee83efb66ac5160954550563351d24'
-size_bytes = 13774690
-build_time = '2026-09-16T08:46:15Z'
+sha256 = '9b0b00a85c41969ee69191fe0b41f11492f71128bc62ad82fc1054c4a34685da'
+size_bytes = 14207234
+build_time = '2026-10-21T16:13:33Z'
 
 [commands.ezgate.binaries.'linux/amd64']
 filename = 'ezgate_linux_amd64'
-sha256 = '561909e814afd14c13cc7fcd152c2e0d0a6955e734cce7a76ce098804c6dcb79'
-size_bytes = 14356642
-build_time = '2026-09-16T08:46:16Z'
+sha256 = '839d67f9d14a7c67a3f5555ed726d13769a5aa74f8dbd62552b19bfe088af95f'
+size_bytes = 14774432
+build_time = '2026-10-21T16:13:39Z'
 
 [commands.ezgate.binaries.'linux/arm64']
 filename = 'ezgate_linux_arm64'
-sha256 = '693c6952a0f0258e9e859edb8c1755237b0733938f77110d0c31e22e78b7471f'
-size_bytes = 13566114
-build_time = '2026-09-16T08:46:17Z'
+sha256 = 'cc59151eae226ba0a6bebc32dc772bdbe0fb6f0737c9dfd855e045c9e475449b'
+size_bytes = 13959328
+build_time = '2026-10-21T16:13:44Z'
 
 [commands.ezgate.binaries.'windows/amd64']
 filename = 'ezgate_windows_amd64.exe'
-sha256 = 'b7e8e21bf41d5c7552818ca57255ddfcfffbdd193b10a8cccdf937ec2752ba5a'
-size_bytes = 14708224
-build_time = '2026-09-16T08:46:17Z'
+sha256 = '9680512dafbbcc070d8385160aca4b65d3ec7e78c4fc489d3134f3e8d47f3537'
+size_bytes = 15091712
+build_time = '2026-10-21T16:13:50Z'
 
 [commands.ezgate.binaries.'windows/arm64']
 filename = 'ezgate_windows_arm64.exe'
-sha256 = 'a70f65cfb9a095730504d2adce90ef6e5858fd76e4521a05a26db526dac5a0e1'
-size_bytes = 13579776
-build_time = '2026-09-16T08:46:18Z'
+sha256 = '984bf0512e915d07c7c7f70be1eda31ffb5d0133676d05b3bca2efc218a79737'
+size_bytes = 13957632
+build_time = '2026-10-21T16:13:54Z'
 
 [commands.ezgrant]
-version = '0.1.2'
+version = '1.0.0'
 description = "ezgrant is the issuer-side tool for authorization grants. It creates an\nindependent passphrase-protected signing key, reviews a prepared grant.toml,\nadds a detached signature, and verifies the finished bundle locally."
-platforms = ['darwin/amd64', 'darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
+platforms = ['darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
 
 [commands.ezgrant.binaries]
-[commands.ezgrant.binaries.'darwin/amd64']
-filename = 'ezgrant_darwin_amd64'
-sha256 = 'a429a4e462cc9a0654759e8f7bfda1808d29ab20f563aefd8a9d073e8958f691'
-size_bytes = 10128256
-build_time = '2026-09-16T08:46:19Z'
-
 [commands.ezgrant.binaries.'darwin/arm64']
 filename = 'ezgrant_darwin_arm64'
-sha256 = '26cc9e2fcb20b6e0d433dbd5f440f82ea4062f84e6ca85a361b1989a4c759e1f'
-size_bytes = 9323762
-build_time = '2026-09-16T08:46:19Z'
+sha256 = '554cb3a6a4c4b443f1fc746944ffd917112a0720efd46246ccb70b69683aa2b2'
+size_bytes = 9739602
+build_time = '2026-10-21T16:13:56Z'
 
 [commands.ezgrant.binaries.'linux/amd64']
 filename = 'ezgrant_linux_amd64'
-sha256 = '1c461851185aee27f44c9183bd92f0539230d38efa5091be86f69bfe11ad4ee9'
-size_bytes = 9920674
-build_time = '2026-09-16T08:46:20Z'
+sha256 = '8ba15130ea6c35fc66f2f57a6332b07ce1db1d50b010d00d86325fd919f28ef0'
+size_bytes = 10350752
+build_time = '2026-10-21T16:13:57Z'
 
 [commands.ezgrant.binaries.'linux/arm64']
 filename = 'ezgrant_linux_arm64'
-sha256 = '94addd112042d905512db2e89b41de6b1e3c245b2244eb6b8aee6a11c37b1f70'
-size_bytes = 9109666
-build_time = '2026-09-16T08:46:20Z'
+sha256 = 'dbe2333904988835b716434b0ead932209d620cc8194f3e66a48542bff7a8c3b'
+size_bytes = 9502880
+build_time = '2026-10-21T16:13:57Z'
 
 [commands.ezgrant.binaries.'windows/amd64']
 filename = 'ezgrant_windows_amd64.exe'
-sha256 = 'd35a0f9769fa3e255eec4cdc724dd1e3adcdb8698fdc5827cf32e909b37a1144'
-size_bytes = 10292224
-build_time = '2026-09-16T08:46:21Z'
+sha256 = '24e9ae4cb257d2b040ba08c31b00e7c6f2c02d374b2c42055ad5c6f859de9e02'
+size_bytes = 10686464
+build_time = '2026-10-21T16:13:58Z'
 
 [commands.ezgrant.binaries.'windows/arm64']
 filename = 'ezgrant_windows_arm64.exe'
-sha256 = 'ab666e02091a917f9771224c065ba68171f653969c803877fe751664ead0f206'
-size_bytes = 9278464
-build_time = '2026-09-16T08:46:21Z'
+sha256 = '409ded0b347375b08596181478425c66c551b02f0143402d6290602ae11de92c'
+size_bytes = 9670656
+build_time = '2026-10-21T16:13:58Z'
 
 [commands.ezlog]
 version = '1.1.2'
 description = 'A tool for viewing and managing logs of ez toolkit applications.'
-platforms = ['darwin/amd64', 'darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
+platforms = ['darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
 
 [commands.ezlog.binaries]
-[commands.ezlog.binaries.'darwin/amd64']
-filename = 'ezlog_darwin_amd64'
-sha256 = '99fb3369bc1a7f73b6791024893fd78b514a5c4b30abe440cfaacc5b41282b39'
-size_bytes = 11196928
-build_time = '2026-09-16T08:46:22Z'
-
 [commands.ezlog.binaries.'darwin/arm64']
 filename = 'ezlog_darwin_arm64'
-sha256 = 'eb9937f77fac95214ca561f0184750881bf36390bb0d27a715b944dc09625980'
-size_bytes = 10400658
-build_time = '2026-09-16T08:46:23Z'
+sha256 = '7c3c1803b6b7923dade7e3726bf89647a01fba4479cb2e761fd73b2dfd84e319'
+size_bytes = 10935634
+build_time = '2026-10-21T16:13:59Z'
 
 [commands.ezlog.binaries.'linux/amd64']
 filename = 'ezlog_linux_amd64'
-sha256 = '29331b9f65253dc1bb5dd34cbf903e2915670e0def2c1d61e9df56c5b7cade3d'
-size_bytes = 10932386
-build_time = '2026-09-16T08:46:23Z'
+sha256 = 'eacb15549a5eaec1a90922297decb4b8ab34b0f956ea3b2f1d0ce7d5ced34807'
+size_bytes = 11530400
+build_time = '2026-10-21T16:14:00Z'
 
 [commands.ezlog.binaries.'linux/arm64']
 filename = 'ezlog_linux_arm64'
-sha256 = '9614e4368bc143dff8462b3bafe4e20a04011c842ae09b159e37da657e5f8846'
-size_bytes = 10158242
-build_time = '2026-09-16T08:46:24Z'
+sha256 = '7a845a5662c414f6d72578a79705999f8b97c62d64136f1e5757a5d7652dea4d'
+size_bytes = 10682528
+build_time = '2026-10-21T16:14:00Z'
 
 [commands.ezlog.binaries.'windows/amd64']
 filename = 'ezlog_windows_amd64.exe'
-sha256 = '418e8b8047122abb10c4adf41ea9db6936bebc96a98de7a9e277957ad6d5483a'
-size_bytes = 11341824
-build_time = '2026-09-16T08:46:24Z'
+sha256 = 'f24299adf2b89ee7cfe86de58082afeab86a4ee8de8a6ae99125284d8a971bc2'
+size_bytes = 11922432
+build_time = '2026-10-21T16:14:01Z'
 
 [commands.ezlog.binaries.'windows/arm64']
 filename = 'ezlog_windows_arm64.exe'
-sha256 = 'e5be83c81d3dcec988b43eb0dd9b3ab86b8c58e704a2b9517ff3dc0026f5f477'
-size_bytes = 10324480
-build_time = '2026-09-16T08:46:25Z'
+sha256 = '760a3e2045f8cce4fa35ede469070fba66d944c134801b3c19cb5f48e232c943'
+size_bytes = 10831872
+build_time = '2026-10-21T16:14:01Z'
 
 [commands.ezsecret]
-version = '0.5.2'
+version = '1.0.0'
 description = 'ezsecret is the operator-facing side of the ezsecret toolkit.'
 platforms = ['darwin/arm64', 'linux/amd64', 'linux/arm64']
 
 [commands.ezsecret.binaries]
 [commands.ezsecret.binaries.'darwin/arm64']
 filename = 'ezsecret_darwin_arm64'
-sha256 = '3d10bbd4ed8d94a5bda77be16b7382345ca1a8d73aefddd1aa52d556dc933420'
-size_bytes = 15348946
-build_time = '2026-09-16T08:46:27Z'
+sha256 = '63e1923cfc4d0419896ccf9e39a89412f1987fb892ab7046fbcdc546b18a0081'
+size_bytes = 15680146
+build_time = '2026-10-21T16:14:10Z'
 
 [commands.ezsecret.binaries.'linux/amd64']
 filename = 'ezsecret_linux_amd64'
-sha256 = '293b635e9742c1e59d838df675cd715a3cba4703a4317c8db1aac9a44d9ffd98'
-size_bytes = 16060578
-build_time = '2026-09-16T08:46:29Z'
+sha256 = '2d33e0f32a829a1d17aeec25eccdde7281efca45bdaaeec8c43bd91e6efd34c6'
+size_bytes = 16421024
+build_time = '2026-10-21T16:14:13Z'
 
 [commands.ezsecret.binaries.'linux/arm64']
 filename = 'ezsecret_linux_arm64'
-sha256 = 'd292c53c41ca82f7dcb34409f1b240ae1ed7bba7bbeb92e66ab925eddee988fa'
-size_bytes = 14876834
-build_time = '2026-09-16T08:46:30Z'
+sha256 = 'e63fd24b4825ee0337927f55262d27f3bba493db82f72830afc8a5dae46b423b'
+size_bytes = 15204512
+build_time = '2026-10-21T16:14:16Z'
 
 [commands.ezsecretd]
-version = '0.5.2'
+version = '1.0.0'
 description = 'ezsecretd is the long-lived component of the ezsecret toolkit.'
 platforms = ['darwin/arm64', 'linux/amd64', 'linux/arm64']
 
 [commands.ezsecretd.binaries]
 [commands.ezsecretd.binaries.'darwin/arm64']
 filename = 'ezsecretd_darwin_arm64'
-sha256 = 'f3cd66cf7ecf0f99f7c7282a7f650a11a572075ca09221d73165b72cbb9c025f'
-size_bytes = 14081570
-build_time = '2026-09-16T08:46:31Z'
+sha256 = '291fc6edc3a97f7a271340b5c2d603e47a1b4448eaf30d1e511fc33ceb59d453'
+size_bytes = 14395906
+build_time = '2026-10-21T16:14:16Z'
 
 [commands.ezsecretd.binaries.'linux/amd64']
 filename = 'ezsecretd_linux_amd64'
-sha256 = '4d025e613c13779c36ef459f7aa5f3a6e863eac429b017ff4e434d31eb8541ce'
-size_bytes = 14717090
-build_time = '2026-09-16T08:46:32Z'
+sha256 = '4a89b501789aff78ea2efe37bd9b2564535f8f9c2394e1b144a307ee655fa0e4'
+size_bytes = 15028384
+build_time = '2026-10-21T16:14:17Z'
 
 [commands.ezsecretd.binaries.'linux/arm64']
 filename = 'ezsecretd_linux_arm64'
-sha256 = '5b1c1626bf0fdeeea9261c0bedef020b2c1496e43828ab0a15d45f20c2bb8ad3'
-size_bytes = 13697186
-build_time = '2026-09-16T08:46:33Z'
+sha256 = 'd54c10f5e14a5fef59bdd0ae7343c09f85ec36e69494fe3a2e9ef3acfac6b6ee'
+size_bytes = 13893792
+build_time = '2026-10-21T16:14:18Z'
 
 [commands.ezt]
-version = '2.1.0'
+version = '3.0.0'
 description = "ezt is a command-line interface for managing Elvin Zeng's toolkit."
-platforms = ['darwin/amd64', 'darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
+platforms = ['darwin/arm64', 'linux/amd64', 'linux/arm64', 'windows/amd64', 'windows/arm64']
 
 [commands.ezt.binaries]
-[commands.ezt.binaries.'darwin/amd64']
-filename = 'ezt_darwin_amd64'
-sha256 = '31ae7c79fbb6443b7aaec54c1d3e8596baef15137f99d9cf20313d08f385c740'
-size_bytes = 13532608
-build_time = '2026-09-16T08:46:34Z'
-
 [commands.ezt.binaries.'darwin/arm64']
 filename = 'ezt_darwin_arm64'
-sha256 = '7aa5e4424cf45c14a7f5402bedcb301ef38ca249dc22aa124c4ec5a851e6f56b'
-size_bytes = 12457506
-build_time = '2026-09-16T08:46:35Z'
+sha256 = '52c81e2cd23e4c637fe893cfa1ec0d881b7298de55b1b558a04ace71a231dffa'
+size_bytes = 12922786
+build_time = '2026-10-21T16:14:25Z'
 
 [commands.ezt.binaries.'linux/amd64']
 filename = 'ezt_linux_amd64'
-sha256 = '67c7374355ef1d6be84ff16df6171dcf416fe63335ffb8a6f79d3972b9d06c85'
-size_bytes = 13246626
-build_time = '2026-09-16T08:46:35Z'
+sha256 = 'a5cfb0d2255704e1f062288e075c25f3b0f874f580e976ea35b09322d4b0ccf4'
+size_bytes = 13701280
+build_time = '2026-10-21T16:14:25Z'
 
 [commands.ezt.binaries.'linux/arm64']
 filename = 'ezt_linux_arm64'
-sha256 = '5c5fa93febbaea33a4e1f04096ec42ac8ffda3fb0c39852732159b9e3a44d2dd'
-size_bytes = 12189858
-build_time = '2026-09-16T08:46:36Z'
+sha256 = 'b66a6c720c5d9c59eea353844a596e6171fc8b5eb7800a72dde99bdecc13d978'
+size_bytes = 12583072
+build_time = '2026-10-21T16:14:26Z'
 
 [commands.ezt.binaries.'windows/amd64']
 filename = 'ezt_windows_amd64.exe'
-sha256 = '0ae8f79399c494503e82532b48febdbf4d7fbb4062e3ccd63fea418e54d5f879'
-size_bytes = 13748736
-build_time = '2026-09-16T08:46:37Z'
+sha256 = '440f6985aea693f14ed0a9be30abb79da1c487835f9bae90a08e821535a27558'
+size_bytes = 14171136
+build_time = '2026-10-21T16:14:28Z'
 
 [commands.ezt.binaries.'windows/arm64']
 filename = 'ezt_windows_arm64.exe'
-sha256 = '6657c76e9f03205ab239c1cc9c7758b6f7185d811ab32089fb198b8b364fc1ac'
-size_bytes = 12400128
-build_time = '2026-09-16T08:46:38Z'
+sha256 = '40e507f67d4926ec7e5f2d51018cb1f6e44dd056f369ab6c7c5a1d8fbfd8ed02'
+size_bytes = 12821504
+build_time = '2026-10-21T16:14:29Z'
 
 [packages]
-[packages.'darwin/amd64']
-filename = 'ez-toolkit-darwin-amd64-package-20260916084640.tar.xz'
-sha256 = '4b5e04f1a24e1c6d1a027db2b55378a69329d9f7f316a679dcc956f948575a4c'
-size_bytes = 9231240
-pack_time = '2026-09-16T08:46:40Z'
-includes = ['ezcrypt', 'ezgate', 'ezgrant', 'ezlog', 'ezt']
-
 [packages.'darwin/arm64']
-filename = 'ez-toolkit-darwin-arm64-package-20260916084640.tar.xz'
-sha256 = '1fcd7457f6aa92fd9b5b891d377f78dbdfa8be48751016c588f5ec0a56e6e616'
-size_bytes = 12123480
-pack_time = '2026-09-16T08:46:40Z'
+filename = 'ez-toolkit-darwin-arm64-package-20261021161431.tar.xz'
+sha256 = '7eac4f9f52226f5cf46f23378e0ced4ced9880f2c5f7e700fb320e9d89642de8'
+size_bytes = 12430732
+pack_time = '2026-10-21T16:14:31Z'
 includes = ['ezcrypt', 'ezgate', 'ezgrant', 'ezlog', 'ezsecret', 'ezsecretd', 'ezt']
 
 [packages.'linux/amd64']
-filename = 'ez-toolkit-linux-amd64-package-20260916084640.tar.xz'
-sha256 = '2614fee9d39980d6b453cc50a5bf6d726ba79b8e1fe8f3aff1789868a1341669'
-size_bytes = 12326180
-pack_time = '2026-09-16T08:46:40Z'
+filename = 'ez-toolkit-linux-amd64-package-20261021161431.tar.xz'
+sha256 = 'a77dc346de9c12b804cab6d5a710c2b8351816c4a9cdd83186379c83ab1e2846'
+size_bytes = 12654024
+pack_time = '2026-10-21T16:14:31Z'
 includes = ['ezcrypt', 'ezgate', 'ezgrant', 'ezlog', 'ezsecret', 'ezsecretd', 'ezt']
 
 [packages.'linux/arm64']
-filename = 'ez-toolkit-linux-arm64-package-20260916084640.tar.xz'
-sha256 = '5da9fe1851b35249aae40f1dc3aa09b37afac24174dfb7fa82a3346e373abb60'
-size_bytes = 11018692
-pack_time = '2026-09-16T08:46:40Z'
+filename = 'ez-toolkit-linux-arm64-package-20261021161431.tar.xz'
+sha256 = '4a6ad3f479c062058113bc03cad31dfd5166722163b63c751ceff3f5112286db'
+size_bytes = 11287388
+pack_time = '2026-10-21T16:14:31Z'
 includes = ['ezcrypt', 'ezgate', 'ezgrant', 'ezlog', 'ezsecret', 'ezsecretd', 'ezt']
 
 [packages.'windows/amd64']
-filename = 'ez-toolkit-windows-amd64-package-20260916084640.tar.xz'
-sha256 = 'fe9e4378a990b5425a186b5c76a14a7db9514bae37eb65088e84b2ac4397296f'
-size_bytes = 9373424
-pack_time = '2026-09-16T08:46:40Z'
+filename = 'ez-toolkit-windows-amd64-package-20261021161431.tar.xz'
+sha256 = 'c9a4be1f2f116db1fb6781e11223b2ff73aa4224d9c0c28e92095196f2799f50'
+size_bytes = 9682244
+pack_time = '2026-10-21T16:14:31Z'
 includes = ['ezcrypt', 'ezgate', 'ezgrant', 'ezlog', 'ezt']
 
 [packages.'windows/arm64']
-filename = 'ez-toolkit-windows-arm64-package-20260916084640.tar.xz'
-sha256 = 'f5a5b13a13af107b9ab6c856a410c67f3f3f30680a38ae70eb8537654ae1aa7f'
-size_bytes = 8146040
-pack_time = '2026-09-16T08:46:40Z'
+filename = 'ez-toolkit-windows-arm64-package-20261021161431.tar.xz'
+sha256 = 'a4ec66016f4f39bf1e1295dd1f9066627a155cb10dc60fbe83219c4e780ef078'
+size_bytes = 8390048
+pack_time = '2026-10-21T16:14:31Z'
 includes = ['ezcrypt', 'ezgate', 'ezgrant', 'ezlog', 'ezt']
